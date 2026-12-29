@@ -1,5 +1,4 @@
 ## Hi there 👋
-
 <!-- I'm **BHAVANA CHENNU** 
 # 💫 About Me:
 .AI Enthusiast .Full-Stack Developer
