@@ -1,24 +1,78 @@
-## Hi there 👋 I'm **BHAVANA CHENNU**
+<div align="center">
 
-### 💫 About Me
-- 🎓 Computer Science Engineering student (CGPA: **8.95**)
-- 💻 **Full-Stack Developer** & 🤖 **AI Enthusiast**
-- 🛠️ Built multiple hands-on projects across modern web development, backend architectures, and machine learning
-- 🌱 Exploring scalable full-stack systems, LLMs, and practical AI applications
+# Hi 👋, I'm **Bhavana Chennu**
 
-### 🌐 Socials
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/bhavana-chennu/) [![Email](https://shields.io)](mailto:bhavanachennu61@gmail.com)
+### **Full-Stack Developer & AI Enthusiast**
+*B.Tech in Computer Science & Engineering (Class of 2027) • CGPA: **8.75** • Open to Opportunities*
 
-### 💻 Tech Stack
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white)
+[![Portfolio](https://shields.io)](https://bhavanachennu-portfolio.vercel.app/)
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Email](https://shields.io)](mailto:bhavanachennu61@gmail.com)
 
-### 📊 GitHub Stats
-![](https://vercel.app)<br/>
-![](https://streak-stats.demolab.com/?user=BhavanaChennu&theme=dark&hide_border=false)<br/>
-![](https://vercel.app)
-
-### 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=BhavanaChennu&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+</div>
 
 ---
-![](https://komarev.com/ghpvc/?username=BhavanaChennu&icon=0&color=0)
+
+### 💫 About Me
+- 🎓 Pursuing **B.Tech in Computer Science and Engineering** (Graduating **2027**, CGPA: **8.75**)
+- 💻 **Full-Stack Developer** building scalable web applications and REST APIs with **Java, Spring Boot, and React**
+- 🤖 **AI Enthusiast** working with **Groq API, Hugging Face, Machine Learning, and NLP** to combine software engineering with AI
+- 🌐 Explore my work and resume on my [Portfolio Website](https://bhavanachennu-portfolio.vercel.app/)
+
+---
+
+### 💻 Tech Stack
+
+**Languages**  
+![Java](https://shields.io)
+![Python](https://shields.io)
+![JavaScript](https://shields.io)
+![SQL](https://shields.io)
+
+**Frameworks & Libraries**  
+![Spring Boot](https://shields.io)
+![React](https://shields.io)
+![REST APIs](https://shields.io)
+![scikit-learn](https://shields.io)
+![Streamlit](https://shields.io)
+
+**AI & Integrations**  
+![Groq API](https://shields.io)
+![Hugging Face](https://shields.io)
+![Machine Learning](https://shields.io)
+![NLP](https://shields.io)
+
+**Databases**  
+![MySQL](https://shields.io)
+![PostgreSQL](https://shields.io)
+![MongoDB](https://shields.io)
+
+**Tools & Platforms**  
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+![Postman](https://shields.io)
+![VS Code](https://shields.io)
+![IntelliJ IDEA](https://shields.io)
+![Jupyter](https://shields.io)
+![Google Colab](https://shields.io)
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+
+![Bhavana's GitHub Stats](https://vercel.app)
+![Top Languages](https://vercel.app)
+
+![GitHub Streak](https://demolab.com)
+
+</div>
+
+---
+
+<div align="center">
+
+![Profile Views](https://komarev.com)
+
+</div>
